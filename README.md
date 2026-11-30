@@ -46,7 +46,3 @@ The CSV file is created in the project folder.
 - Navigating the HTML structure with BeautifulSoup (`find`, `find_all`)
 - Turning unstructured web data into a structured dataset with Pandas
 
-## Author
-
-**Hafssa Hamidi** – Software engineer (ENSA Marrakech), M2 student at Université de Lorraine
-[LinkedIn](https://www.linkedin.com/in/hafssa-hamidi-0a7593204)
